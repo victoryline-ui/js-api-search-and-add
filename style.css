@@ -1,0 +1,53 @@
+.container2{   
+        min-height: 25vh;
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+  
+}
+
+.Container{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+      flex-direction: column;
+}
+.New-Container{
+    border: solid black;
+    margin: 5px;
+    width: 100%;
+    max-width: 750px;
+ padding: 20px;
+}
+
+.Search,
+.TitleC,
+.BodyC{
+    width: 50%;
+    max-width: 600px;
+
+    padding: 10px;
+     padding: 12px;
+  
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+
+}
+.addBtn {
+    width: 15%;
+    
+    max-width: 600px;
+
+    border: none;
+    border-radius: 8px;
+
+    color: rgb(252, 251, 251);
+    background-color: rgb(19, 19, 15);
+    font-size: 1rem;
+    cursor: pointer;
+
+}
